@@ -1,5 +1,9 @@
 # Slow Bloom — A Specialty Coffee Field Guide
 
+> **Merged:** this guide now lives in [Coffee Journal](https://krish2248.github.io/Coffee-Journal/guide/) together with a brew timer and tasting notes. This repo stays as the original standalone version.
+
+**Live:** https://krish2248.github.io/coffee-app/
+
 A static, no-dependency website about specialty coffee: the Hario V60, five brew recipes, roast levels, bean species and varieties, flavor notes, why specialty coffee is different, its history, and market-growth analytics.
 
 ## What's inside
@@ -12,7 +16,7 @@ A static, no-dependency website about specialty coffee: the Hario V60, five brew
 - **Beans** — Arabica, Robusta, Liberica, Excelsa comparison plus six key varieties
 - **Flavor guide** — six flavor families with descriptors and a four-step tasting method
 - **History timeline** — from Ethiopian legend to the third wave
-- **Analytics** — animated market-size, regional-consumption, production-share, and segment-growth charts
+- **Analytics** — illustrative market charts (rounded estimates, see the note below)
 - Responsive layout, keyboard-friendly navigation, reduced-motion support
 
 ## Run locally
@@ -38,3 +42,5 @@ No build step, no frameworks, no external requests.
 ## A note on the data
 
 The market figures are rounded, illustrative estimates compiled from publicly reported industry research (SCA, ICO, World Coffee Research, NCA, and market-research summaries). Methodologies differ — verify before citing commercially.
+
+MIT licence.
